@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Year With You — 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Dancing+Script:wght@500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="garden" aria-hidden="true"></canvas>
+<div id="loader" role="status"><div class="bud" aria-hidden="true"><i style="--a:0deg;--d:0.00s"></i><i style="--a:45deg;--d:0.08s"></i><i style="--a:90deg;--d:0.16s"></i><i style="--a:135deg;--d:0.24s"></i><i style="--a:180deg;--d:0.32s"></i><i style="--a:225deg;--d:0.40s"></i><i style="--a:270deg;--d:0.48s"></i><i style="--a:315deg;--d:0.56s"></i><b>♡</b></div><p>A Year With You</p><small>Growing our garden…</small><span class="line" aria-hidden="true"></span></div>
+<div id="bar"><a href="#home" class="brand">A year with you</a><button id="menu" aria-label="Menu" aria-expanded="false"><span></span><span></span></button><nav><a href="#letter">Letter</a><a href="#memories">Little things</a><a href="#timeline">Timeline</a><a href="#reasons">Reasons</a><a href="#bucket">Bucket list</a><a href="#promise">Promise</a><a href="#well">Well</a><a href="#surprise">Surprise</a><a href="#secret">Secret</a></nav><i id="progressbar"></i></div>
+
+<header id="home">
+  <i class="fl tl" data-f="lr"></i><i class="fl tr" data-f="sr"></i>
+  <h1>A Year With You</h1>
+  <p>A little world made just for you.<small>Welcome to 2027, my love.</small></p>
+  <div id="countdown" role="timer"></div>
+  <a class="btn" href="#letter">Enter Our Little World ♡</a>
+  <i class="fl bouquet" data-f="rslrlsr"></i>
+</header>
+
+<section id="letter">
+  <h2>Our love letter</h2><p>365 more days to make memories, share laughter, and love each other.</p>
+  <div class="env-wrap">
+    <i class="fl side left" data-f="rl"></i><i class="fl side right" data-f="lr"></i>
+    <button id="envelope" aria-expanded="false" aria-controls="paper"><span class="flap"></span><span class="seal">♡</span><span class="hint">Tap to open</span></button>
+  </div>
+  <article id="paper"><div id="letterText"></div></article>
+</section>
+
+<section id="memories"><h2>A Thousand Little Things That Remind Me of You</h2><p>Tap anything in the garden.</p><div id="things"></div><p id="found" aria-live="polite"></p></section>
+
+<section id="timeline"><h2>Our timeline</h2><p>The moments that made us. Tap a date to change it.</p><ol id="line"></ol></section>
+
+<section id="reasons">
+  <h2>365 reasons why I love you</h2>
+  <p>Tap a card. Tap it again for another reason.</p>
+  <p id="opened" aria-live="polite">Open your first reason</p>
+  <div id="cards"></div>
+</section>
+
+<section id="bucket">
+  <h2>Our 2027 bucket list</h2>
+  <div class="list"><i class="fl corner a" data-f="s"></i><i class="fl corner b" data-f="r"></i><div class="meter"><i></i></div><ul id="todo"></ul><div class="add"><input id="newitem" maxlength="60" placeholder="Add our own dream" aria-label="New bucket list item"><button id="additem">Add</button></div><p id="progress" aria-live="polite"></p></div>
+</section>
+
+<section id="promise">
+  <h2>A promise for 2027</h2>
+  <div class="three"><i class="fl" data-f="rrr"></i><i class="fl" data-f="lll"></i><i class="fl" data-f="sss"></i></div>
+  <blockquote>I promise to be patient when things are hard, and to listen until I understand. I'll be loyal, I'll tell you the truth gently, and I'll talk to you instead of pulling away. Every day of 2027, I will keep choosing you, and keep growing together with you.</blockquote>
+</section>
+
+<section id="well"><h2>The wishing well</h2><p>Make a wish for us, then drop it in.</p>
+  <div class="well"><i class="coin"></i></div>
+  <div class="add"><input id="wish" maxlength="100" placeholder="I wish…" aria-label="Your wish"><button id="drop">Make a wish</button></div>
+  <p id="answer" class="story" aria-live="polite"></p></section>
+
+<section id="surprise">
+  <div class="sun"></div>
+  <p class="big">Of all the beautiful things this world has to offer, you're still my favorite.</p>
+  <p class="wish">Happy New Year, My Love. Here's to another beautiful year together. 2027 ♡</p>
+  <p class="wish">Thank you for being my home. Wherever this year takes us, I want to walk there with you.</p>
+  <i class="fl bouquet" data-f="srlsrls"></i>
+</section>
+
+<section id="secret"><h2>The secret garden</h2><p id="gate" aria-live="polite"></p><button class="btn" id="enter" hidden>Open the gate</button>
+  <button class="btn" id="final" hidden>Read the last letter</button></section>
+<dialog id="note" aria-label="A note"><p></p><button>Keep it close</button></dialog>
+<div id="veil" aria-hidden="true"></div><div id="toast" role="status"></div>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script defer src="models.js"></script>
+<script defer src="script.js"></script>
+<script defer src="ui.js"></script>
+<script defer src="world.js"></script>
+<script defer src="extras.js"></script>
+</body>
+</html>
